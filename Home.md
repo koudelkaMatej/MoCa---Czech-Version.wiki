@@ -74,5 +74,5 @@ _Import kivy_
 Dále je nutné přepsat cestu uložení do jakékoli složky v PC v main.py
 Nyní již stačí kliknout pravým do okna editoru a dát Run Python File from terminal. 
 
-Pokud tento návod nebude fungovat zde je odkaz na oficiální stránky kivy
+Pokud tento návod nebude fungovat zde je odkaz na oficiální stránky kivy, kde je více způsobu než jen tento.
 [Odkaz na Kivy ORG](https://kivy.org/doc/stable-1.10.1/installation/installation-linux.html)
