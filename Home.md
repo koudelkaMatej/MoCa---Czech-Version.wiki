@@ -2,7 +2,7 @@
 
 # Uživatelský návod
 1.	Instalace mobilní aplikace Kivy Launcher z https://play.google.com/store/apps/details?id=org.kivy.pygame 
-2.	V mobilním zařízení vytvořte složku s názvem „kivy“ do rootu uložiště. Viz. Obrázek 16.
+2.	V mobilním zařízení vytvořte složku s názvem „kivy“ do rootu uložiště. Viz. Obrázek Root zařízení
 3.	Z Gitového uložiště si stáhněte jednotlivé verze MoCy a vložte do vytvořené složky https://github.com/koudelkaMatej/MoCa---Czech-Version
 4.	Spusťte aplikaci Kivy Launcher a vyberte krátkou nebo dlouhou verzi
 
@@ -14,7 +14,7 @@
 
 7.	Poslední stránka slouží jako upozornění pro předání doktorovi, který poté může dát možnosti a další test pro hodnocení testu od začátku.
 
-8.	Výsledky exportů se ukládají do složky „výsledky“ v rootu zařízení. Viz. Obrázek 
+8.	Výsledky exportů se ukládají do složky „výsledky“ v rootu zařízení. Viz. Obrázek níže
 
 ![Root zařízení](https://github.com/koudelkaMatej/obrazky/blob/master/rootBP.png)
 
