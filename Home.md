@@ -19,6 +19,7 @@
 ![Root zařízení](https://github.com/koudelkaMatej/obrazky/blob/master/rootBP.png)
 
 10.	Výsledky se ukládají podle zvolené verze do podsložek KV a DV
+11.	Výsledek se ukládá jako CSV soubor, který lze otevřít v tabulkovém editoru či lze jinak zpracovat. Dále se zde ukládají obrázky (screenshoty) některých úloh (např. kreslení).
  
 # Nastavení vývojového prostředí
 
