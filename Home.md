@@ -39,37 +39,37 @@ Důležité je mít vpravo nahoře Python a vlevo dole Python ve verzi 2.7.*
 ![](https://github.com/koudelkaMatej/obrazky/blob/master/3.png)
 
 Updatujeme pip v terminálovém okně
-_python -m pip install --upgrade pip_
+`_python -m pip install --upgrade pip_`
 
 Instalace Kivy (novější verze nejdou kvůli podpoře Python2
-_python -m pip install kivy==1.10.1_
+`python -m pip install kivy==1.10.1`
 
 Instalace kivy neobsahuje knihovny, proto je nainstalujeme pomocí tohoto příkazu
-_sudo apt-get install -y \_
-    _python-pip \_
-    _build-essential \_
-    _git \_
-    _python \_
-    _python-dev \_
-    _ffmpeg \_
-    _libsdl2-dev \_
-    _libsdl2-image-dev \_
-    _libsdl2-mixer-dev \_
-    _libsdl2-ttf-dev \_
-    _libportmidi-dev \_
-    _libswscale-dev \_
-    _libavformat-dev \_
-    _libavcodec-dev \_
-    _zlib1g-dev_
+_**_sudo apt-get install -y \_**_
+    _**_python-pip \_**_
+    _**_build-essential \_**_
+    _**_git \_**_
+    _**_python \_**_
+    _**_python-dev \_**_
+    _**_ffmpeg \_**_
+    _**_libsdl2-dev \_**_
+    _**_libsdl2-image-dev \_**_
+    _**_libsdl2-mixer-dev \_**_
+    _**_libsdl2-ttf-dev \_**_
+    _**_libportmidi-dev \_**_
+    _**_libswscale-dev \_**_
+    _**_libavformat-dev \_**_
+    _**_libavcodec-dev \_**_
+    _**_zlib1g-dev_**_
 
 A podporu pro práci se zvukem
-_sudo apt-get install -y \_
-    _libgstreamer1.0 \_
-    _gstreamer1.0-plugins-base \_
-    _gstreamer1.0-plugins-good _
+_**_sudo apt-get install -y \_**_
+   _**_libgstreamer1.0 \_**_
+   _**_gstreamer1.0-plugins-base \_**_
+   _**_gstreamer1.0-plugins-good _**_
 
 Pro spuštění v editoru je nutno připsat příkaz do main.py
-_Import kivy_
+`Import kivy`
 
 Dále je nutné přepsat cestu uložení do jakékoli složky v PC v main.py
 Nyní již stačí kliknout pravým do okna editoru a dát Run Python File from terminal. 
