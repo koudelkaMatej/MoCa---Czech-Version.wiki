@@ -9,16 +9,16 @@
 ![Výběr verze](https://github.com/koudelkaMatej/obrazky/blob/master/vyber.png)
 
 5.	Vyplňte údaje o pacientovi a řiďte se instrukcemi před každou úlohou.
+6.	Pro posun na další úlohu využijte tlačítka možnosti v levém horním rohu.
+7.	Pokud instrukce píše „TENTO TEST ZPRACOVÁVÁ TESTUJÍCÍ!!!“ předejte zařízení doktorovi, který po úloze rovnou udělí body. Body přidá pomocí menu možnosti. Ostatní body může přidělit až po skončení testu. Doktor nebo pacient může spustit hlasovou zprávu pomocí ikony repráčku, aby nemusel číst.
 
-6.	Pokud instrukce píše „TENTO TEST ZPRACOVÁVÁ TESTUJÍCÍ“ předejte zařízení doktorovi, který po úloze rovnou udělí body. Body přidá pomocí menu možnosti. Ostatní body může přidělit až po skončení testu. Doktor může spustit hlasovou zprávu pomocí ikony repráčku, aby nemusel číst.
+8.	Poslední stránka slouží jako upozornění pro předání doktorovi, který poté může dát možnosti a další test pro hodnocení testu od začátku.
 
-7.	Poslední stránka slouží jako upozornění pro předání doktorovi, který poté může dát možnosti a další test pro hodnocení testu od začátku.
-
-8.	Výsledky exportů se ukládají do složky „výsledky“ v rootu zařízení. Viz. Obrázek níže
+9.	Výsledky exportů se ukládají do složky „výsledky“ v rootu zařízení. Viz. Obrázek níže
 
 ![Root zařízení](https://github.com/koudelkaMatej/obrazky/blob/master/rootBP.png)
 
-9.	Výsledky se ukládají podle zvolené verze do podsložek KV a DV
+10.	Výsledky se ukládají podle zvolené verze do podsložek KV a DV
  
 # Nastavení vývojového prostředí
 
