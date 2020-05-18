@@ -23,9 +23,9 @@
  
 # Nastavení vývojového prostředí
 
-V linuxech je potřeba otevřít terminál a nainstalovat si programovací jazyk python pomocí příkazu 
+V linuxech je potřeba otevřít terminál a nainstalovat si programovací jazyk python pomocí příkazu.
 _sudo apt-get install python_
-Dále nainstalovat Editor např. PyCharm, Visual Studio Code, Android studio atd. V našem případě VS Code, jelikož lze spouštět kód přímo v editoru.
+Dále nainstalovat editor např. PyCharm, Visual Studio Code, Android studio atd. V našem případě VS Code, jelikož lze spouštět kód přímo v editoru.
 Po spuštění je potřeba zaškrtnout podporu pro Python
 
 ![](https://github.com/koudelkaMatej/obrazky/blob/master/1.png)
@@ -72,8 +72,8 @@ _**_sudo apt-get install -y \_**_
 Pro spuštění v editoru je nutno připsat příkaz do main.py
 `Import kivy`
 
-Dále je nutné přepsat cestu uložení do jakékoli složky v PC v main.py
-Nyní již stačí kliknout pravým do okna editoru a dát Run Python File from terminal. 
+Dále je nutné přepsat cestu uložení do jakékoli složky v PC v main.py.
+Nyní již stačí kliknout pravým tlačítkem do okna editoru a dát Run Python File from terminal. 
 
 Pokud tento návod nebude fungovat zde je odkaz na oficiální stránky kivy, kde je více způsobu než jen tento.
 [Odkaz na Kivy ORG](https://kivy.org/doc/stable-1.10.1/installation/installation-linux.html)
